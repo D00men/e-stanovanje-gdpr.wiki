@@ -1,3 +1,0 @@
-Projekt e-Stanovanje predstavlja simulacijo spremljanja razvoja javne digitalne storitve za dodeljevanje neprofitnih najemnih stanovanj.
-Nadgradnja projekta je usmerjena v vključitev GDPR zahtev (obveščanje, privolitev/pravna podlaga, izjave, sledljivost).
-V projektu uporabljam GitHub Issues za evidentiranje sprememb, GitHub Projects za faze, oznake (labels) za razvrščanje ter mejnike (milestones) za spremljanje napredka.
